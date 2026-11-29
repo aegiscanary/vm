@@ -1,0 +1,16 @@
+{
+  "run_id": "46304926562",
+  "schema_version": 3,
+  "vm": {
+    "vcpus": 4,
+    "memory_mib": 13824,
+    "disk_virtual_bytes": 68719476736,
+    "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+    "acceleration": "kvm",
+    "machine": "q35-10.0",
+    "firmware": "UEFI / OVMF",
+    "tpm": "TPM 2.0",
+    "image_source": "reference"
+  },
+  "encrypted_endpoint": "AUComQCDHdAMdT4gVWYUK9I/HcMslBLA6S2+pZLJ5jqL959VZ96Imkt22Pzqx+eJ1R4XLG+DqznjSMybiyQO8EHCY0VxQEOr08M4pX9W0x+58Q/DCdHNN4jLq12EZwuiK8BQwQ/iIhCvZm8HlsCzm+C+05KBSUQx2dFCSpeKhPAWklgcDKPafd9sO72IJXIYs6rsRfM7"
+}
